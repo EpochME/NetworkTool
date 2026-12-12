@@ -1,0 +1,82 @@
+# > Quantumult X Copilot Ruleset (Extracted from AI.list)
+# > 语法规范: 独立单行注释，每条规则及其注释单独成块并空行间隔
+# > 策略组名称: Copilot
+
+# =================================================================
+# 5. Copilot (Microsoft Copilot & GitHub Copilot)
+# =================================================================
+
+# Microsoft Copilot Web 主站
+HOST, copilot.microsoft.com, Copilot
+
+# Sydney (Copilot AI 对话核心后端)
+HOST, sydney.bing.com, Copilot
+
+# Bing 搜索 Portal (包含 Copilot 嵌入页)
+HOST, www.bing.com, Copilot
+
+# Bing 重定向服务
+HOST, r.bing.com, Copilot
+
+# Bing API 内部服务
+HOST, services.bingapis.com, Copilot
+
+# Bing Visual Search 图像理解网关
+HOST, gateway.bingviz.microsoft.net, Copilot
+
+# Bing Visual Search App 网关
+HOST, gateway.bingviz.microsoftapp.net, Copilot
+
+# Edge 浏览器内置 Copilot 服务
+HOST-SUFFIX, edgeservices.bing.com, Copilot
+
+# Bing Shopping / Copilot 导购组件
+HOST-SUFFIX, bing-shopping.microsoft-falcon.io, Copilot
+
+# GitHub Copilot 通用域名
+HOST-SUFFIX, githubcopilot.com, Copilot
+
+# GitHub Copilot API 接口
+HOST-SUFFIX, api.githubcopilot.com, Copilot
+
+# GitHub Copilot 模型与数据传输 CDN
+HOST-SUFFIX, copilot.githubusercontent.com, Copilot
+
+# GitHub Copilot 代理服务
+HOST, copilot-proxy.githubusercontent.com, Copilot
+
+# GitHub Copilot 代码补全遥测数据
+HOST, copilot-telemetry.githubusercontent.com, Copilot
+
+# MSN 新闻与 AI 资讯聚合接口
+HOST, api.msn.com, Copilot
+
+# Statsig 功能控制
+HOST, api.statsig.com, Copilot
+
+# MSN 静态资源
+HOST, assets.msn.com, Copilot
+
+# App Center 崩溃收集
+HOST, in.appcenter.ms, Copilot
+
+# 位置服务
+HOST, location.microsoft.com, Copilot
+
+# Microsoft 365 / Office Copilot 接入
+HOST, odc.officeapps.live.com, Copilot
+
+# 微软遥测数据事件中心
+HOST, self.events.data.microsoft.com, Copilot
+
+# 微软应用后端 API
+HOST-SUFFIX, api.microsoftapp.net, Copilot
+
+# Cloudflare 人机验证
+HOST-SUFFIX, challenges.cloudflare.com, Copilot
+
+# 微软托管的 OpenAI API 识别
+HOST-KEYWORD, openaicom-api, Copilot
+
+# Microsoft Corporation ASN
+IP-ASN, 14061, Copilot
