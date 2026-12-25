@@ -1,3 +1,7 @@
+# NAME: Combined AI Rules (Without Copilot)
+# FORMAT: Clash / Mihomo (classical)
+# INCLUDE: OpenAI, Gemini, Grok, Claude
+
 payload:
   # > IP 位置查询
   - DOMAIN,ip-api.com
@@ -108,27 +112,3 @@ payload:
   - DOMAIN,cdn.usefathom.com
   - DOMAIN,api3.siftscience.com
   - DOMAIN,browser-intake-us5-datadoghq.com
-
-  # > 5. Copilot (Microsoft Copilot & GitHub Copilot)
-  - DOMAIN,copilot.microsoft.com
-  - DOMAIN,sydney.bing.com
-  - DOMAIN,www.bing.com
-  - DOMAIN,r.bing.com
-  - DOMAIN,services.bingapis.com
-  - DOMAIN,gateway.bingviz.microsoft.net
-  - DOMAIN,gateway.bingviz.microsoftapp.net
-  - DOMAIN-SUFFIX,edgeservices.bing.com
-  - DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
-  - DOMAIN-SUFFIX,githubcopilot.com
-  - DOMAIN-SUFFIX,api.githubcopilot.com
-  - DOMAIN-SUFFIX,copilot.githubusercontent.com
-  - DOMAIN,copilot-proxy.githubusercontent.com
-  - DOMAIN,copilot-telemetry.githubusercontent.com
-  - DOMAIN,api.msn.com
-  - DOMAIN,assets.msn.com
-  - DOMAIN,in.appcenter.ms
-  - DOMAIN,location.microsoft.com
-  - DOMAIN,odc.officeapps.live.com
-  - DOMAIN,self.events.data.microsoft.com
-  - DOMAIN-SUFFIX,api.microsoftapp.net
-  - DOMAIN-KEYWORD,openaicom-api
