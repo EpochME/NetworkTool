@@ -1,1 +1,30 @@
-q
+# NAME: Copilot Rules
+# FORMAT: Clash / Mihomo (classical)
+# INCLUDE: Microsoft Copilot, GitHub Copilot
+
+payload:
+  # > Microsoft Copilot & Bing AI
+  - DOMAIN,copilot.microsoft.com
+  - DOMAIN,sydney.bing.com
+  - DOMAIN,www.bing.com
+  - DOMAIN,r.bing.com
+  - DOMAIN,services.bingapis.com
+  - DOMAIN,gateway.bingviz.microsoft.net
+  - DOMAIN,gateway.bingviz.microsoftapp.net
+  - DOMAIN-SUFFIX,edgeservices.bing.com
+  - DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
+  - DOMAIN,api.msn.com
+  - DOMAIN,assets.msn.com
+  - DOMAIN,in.appcenter.ms
+  - DOMAIN,location.microsoft.com
+  - DOMAIN,odc.officeapps.live.com
+  - DOMAIN,self.events.data.microsoft.com
+  - DOMAIN-SUFFIX,api.microsoftapp.net
+  - DOMAIN-KEYWORD,openaicom-api
+
+  # > GitHub Copilot
+  - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN-SUFFIX,api.githubcopilot.com
+  - DOMAIN-SUFFIX,copilot.githubusercontent.com
+  - DOMAIN,copilot-proxy.githubusercontent.com
+  - DOMAIN,copilot-telemetry.githubusercontent.com
